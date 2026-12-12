@@ -17,6 +17,11 @@
   a { color:inherit; }
   .wrap { max-width:1080px; margin:0 auto; padding:0 22px; }
   .btn { display:inline-block; text-decoration:none; font-weight:700; border-radius:12px; padding:15px 26px; transition:transform .15s, box-shadow .15s; text-align:center; }
+  .cadeau { background:var(--nuit); color:#fff; border-radius:24px; padding:34px 38px; display:flex; gap:30px; align-items:center; flex-wrap:wrap; }
+  .cadeau img { width:150px; height:150px; border-radius:16px; flex:0 0 auto; }
+  .cadeau div { flex:1 1 320px; }
+  .cadeau h3 { margin:0 0 8px; font-size:24px; } .cadeau h3 em { font-style:normal; color:var(--peche); }
+  .cadeau p { margin:0 0 16px; color:#cfc8ea; }
   .btn:hover { transform:translateY(-2px); }
   .btn-peche { background:var(--peche); color:var(--nuit); box-shadow:0 10px 30px rgba(249,169,139,.35); }
   .btn-violet { background:var(--violet); color:#fff; box-shadow:0 10px 30px rgba(91,43,224,.3); }
@@ -335,6 +340,20 @@ Montre-moi d'abord la version corrigée, puis la version améliorée.</div>
   </div>
 </section>
 
+<!-- ============ CADEAU ============ -->
+<section style="padding:40px 0 0">
+  <div class="wrap">
+    <div class="cadeau">
+      <img src="cadeau.png" alt="10 prompts offerts" loading="lazy">
+      <div>
+        <h3>Pas encore décidé ? <em>10 prompts offerts</em></h3>
+        <p>Recevez gratuitement en PDF les 10 prompts les plus utiles du guide (emails, relances, devis, réseaux sociaux, avis clients) et testez-les dès aujourd'hui. Vous recevrez aussi un code de réduction pour le guide complet.</p>
+        <a class="btn btn-peche" data-lien="cadeau" href="#">Recevoir les 10 prompts gratuits</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ GARANTIE ============ -->
 <section style="padding:60px 0">
   <div class="wrap">
@@ -390,7 +409,8 @@ Montre-moi d'abord la version corrigée, puis la version améliorée.</div>
   /* ====== À PERSONNALISER : collez ici les liens de vos produits Gumroad ====== */
   const LIENS_GUMROAD = {
     guide: "https://dappyapp.gumroad.com/l/guide-ia-10h",
-    pro:   "https://dappyapp.gumroad.com/l/pack-pro-ia-10h"
+    pro:   "https://dappyapp.gumroad.com/l/pack-pro-ia-10h",
+    cadeau: "https://dappyapp.gumroad.com/l/10-prompts-offerts"
   };
   /* ========================================================================== */
 
